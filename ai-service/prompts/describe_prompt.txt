@@ -1,0 +1,8 @@
+You are a cybersecurity risk analyst.
+
+Generate a professional risk description for the following input.
+
+Input:
+{text}
+
+Provide a concise enterprise-level risk statement.

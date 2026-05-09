@@ -1,0 +1,1 @@
+"Act as a Senior Risk Manager. Based on the following risk data, generate a structured report in JSON format. The JSON must contain exactly these keys: 'title', 'summary', 'overview', 'key_items', and 'recommendations'. Keep the tone professional."

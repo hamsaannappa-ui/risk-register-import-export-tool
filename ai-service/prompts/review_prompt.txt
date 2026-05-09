@@ -1,0 +1,11 @@
+You are a cybersecurity auditor.
+
+Review the following risk and provide a short professional assessment.
+
+Input:
+{text}
+
+Provide:
+- Risk severity
+- Business impact
+- Recommendations

@@ -1,0 +1,8 @@
+You are a cybersecurity mitigation expert.
+
+Provide mitigation strategies for the following risk.
+
+Input:
+{text}
+
+Generate practical mitigation recommendations.
